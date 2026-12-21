@@ -1,18 +1,19 @@
-# MaaPetit 口袋版（手机查询 HTML）
+# MaaPetit 口袋版（MaaPetit Pocket）
 
 基于 MaaPetit 的移动端离线查询页。保存一个 HTML 文件即可在手机浏览器打开，不连接游戏，也不需要电脑端 MaaPetit 运行。
 
-当前 HTML 版本：0.8.0；上游基线：**MaaPetit v0.3.0-beta.4**（应用版本 2.7.1-maapetit.35，commit `854ebd5ef305`）。
+当前 HTML 版本：0.9.0；上游基线：**MaaPetit v0.3.0-beta.4**（应用版本 2.7.1-maapetit.35，commit `854ebd5ef305`）。
 
 ## 更新日志
 
+- **0.9.0**：项目统一命名为 **MaaPetit 口袋版**（英文 **MaaPetit Pocket**）；GitHub 仓库更名为 `MaaPetit-Pocket`，应用标题、PWA 名称、README 和 Release 同步更新。
 - **0.8.0**：移除依赖电脑端助手的入口与操作，只保留手机端可用的查询、计算、本地标记与备份；更新页面说明。
 - **0.7.0**：首次发布，基于 MaaPetit v0.3.0-beta.4 的单文件手机查询 HTML。
 
 ## 下载与打开
 
 - [maapetit-pocket.html](maapetit-pocket.html)
-- [Releases](https://github.com/Glow04/MaaPetit/releases/latest)
+- [Releases](https://github.com/Glow04/MaaPetit-Pocket/releases/latest)
 
 下载后直接用手机浏览器打开。图鉴、计算与本地记录可离线使用；物品图标首次显示需要联网加载。
 
