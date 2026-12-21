@@ -1,7 +1,0 @@
-{
-  "MaaPetit_CustomMovement": {
-    "recognition": "DirectHit",
-    "action": "Custom",
-    "custom_action": "maapetit.custom_movement"
-  }
-}

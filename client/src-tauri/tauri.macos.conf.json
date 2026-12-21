@@ -1,9 +1,0 @@
-{
-  "bundle": {
-    "macOS": {
-      "minimumSystemVersion": "14.0",
-      "entitlements": "Entitlements.macos.plist",
-      "infoPlist": "Info.macos.plist"
-    }
-  }
-}
